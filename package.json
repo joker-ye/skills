@@ -1,0 +1,26 @@
+{
+  "private": true,
+  "packageManager": "pnpm@10.28.2",
+  "scripts": {
+    "lint": "eslint .",
+    "start": "tsx src/cli.ts",
+    "prepare": "simple-git-hooks"
+  },
+  "devDependencies": {
+    "@antfu/eslint-config": "^7.6.1",
+    "@clack/prompts": "^1.0.1",
+    "@types/node": "^25.3.2",
+    "eslint": "^9.39.3",
+    "lint-staged": "^16.2.7",
+    "simple-git": "^3.32.3",
+    "simple-git-hooks": "^2.11.1",
+    "tsx": "^4.21.0",
+    "typescript": "^5.9.3"
+  },
+  "simple-git-hooks": {
+    "pre-commit": "pnpm lint-staged"
+  },
+  "lint-staged": {
+    "*.{js,ts,mjs,mts}": "eslint --fix"
+  }
+}
