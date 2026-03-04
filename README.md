@@ -1,6 +1,7 @@
-# RockCookies' Skills
+# joker-ye' Skills
 
-A curated collection of [Agent Skills](https://agentskills.io/home) for full-stack Vue/TypeScript development, with vendored skills synced from upstream repositories via a CLI tool.
+一个精选的、用于全栈 Vue/TypeScript 开发的代理技能集合，通过 CLI 工具从上游存储库同步的技能。
+[Agent Skills](https://agentskills.io/home)
 
 ## Installation
 
@@ -8,32 +9,32 @@ A curated collection of [Agent Skills](https://agentskills.io/home) for full-sta
 npx skills add rockcookies/skills --skill='*' -g
 ```
 
-Or install specific skills:
+或安装特定技能:
 
 ```bash
 npx skills add rockcookies/skills --skill='vue-best-practices' -g
 ```
 
-Learn more about the CLI usage at [skills](https://github.com/vercel-labs/skills).
+在 skills 中了解更多关于 CLI 的使用方法。 [skills](https://github.com/vercel-labs/skills).
 
 ## Skills
 
-### Hand-maintained Skills
+### 手动维护的技能
 
-> Opinionated workflows and conventions maintained by RockCookies.
+> 由 jokerye 维护的主观工作流程和规范。
 
 | Skill | Description |
 |-------|-------------|
-| [evo-archiving](skills/evo-archiving) | Archive changes after implementation by updating architecture docs and ledger for AI context continuity |
-| [evo-brainstorming](skills/evo-brainstorming) | Explore user intent, requirements, and design before any creative work |
-| [evo-executing-plans](skills/evo-executing-plans) | Execute a written implementation plan with batch execution and review checkpoints |
-| [evo-writing-plans](skills/evo-writing-plans) | Write comprehensive implementation plans for multi-step tasks before touching code |
-| [git-master](skills/git-master) | Git expert for atomic commits, rebasing, and history management with style detection |
-| [node-dev](skills/node-dev) | Modern JavaScript/TypeScript runtime development conventions and tooling |
+| [evo-archiving](skills/evo-archiving) | 实施后更新架构文档和账本以存档变更，确保 AI 上下文连续性 |
+| [evo-brainstorming](skills/evo-brainstorming) | 在开始任何创意工作前，探索用户意图、需求和设计 |
+| [evo-executing-plans](skills/evo-executing-plans) | 执行书面实施计划，批量执行和审查检查点 |
+| [evo-writing-plans](skills/evo-writing-plans) | 在接触代码之前，为多步骤任务编写全面的实施计划 |
+| [git-master](skills/git-master) | 精通原子提交、变基和历史管理的 Git 专家，带风格检测 |
+| [node-dev](skills/node-dev) | 现代 JavaScript/TypeScript 运行时开发规范和工具 |
 
-### Vendored Skills
+### 专有技能
 
-Synced from external repositories that maintain their own skills.
+从外部仓库同步，这些仓库维护自己的技能。
 
 | Skill | Description | Source |
 |-------|-------------|--------|
@@ -48,17 +49,17 @@ Synced from external repositories that maintain their own skills.
 | [frontend-design](skills/frontend-design) | Production-grade frontend interfaces with high design quality | [anthropics/skills](https://github.com/anthropics/skills) |
 | [web-design-guidelines](skills/web-design-guidelines) | Web Interface Guidelines compliance and UX audits | [vercel-labs/agent-skills](https://github.com/vercel-labs/agent-skills) |
 
-## How It Works
+## 工作原理
 
-This project uses a CLI tool (`pnpm start`) to manage vendored skill repositories:
+该项目使用一个 CLI 工具（ pnpm start ）来管理供应商技能仓库：:
 
 1. **`pnpm start vendor`** - Clone/update external git repositories into `vendor/`
 2. **`pnpm start sync`** - Copy skill files from vendor repos into `skills/`
 3. **`pnpm start cleanup`** - Remove orphaned vendor repositories
 
-Repository sources and skill mappings are configured in [meta.ts](meta.ts).
+存储库源和技能映射在 meta.ts 中配置。 [meta.ts](meta.ts).
 
-## Development
+## 开发
 
 ```bash
 # Install dependencies
@@ -74,10 +75,10 @@ pnpm start sync
 pnpm start cleanup
 ```
 
-## Credits
+## 致谢
 
 Project structure and workflow inspired by [antfu/skills](https://github.com/antfu/skills).
 
-## License
+## License 许可证
 
 MIT
