@@ -6,13 +6,13 @@
 ## Installation
 
 ```bash
-npx skills add rockcookies/skills --skill='*' -g
+npx skills add joker-ye/skills --skill='*' -g
 ```
 
 或安装特定技能:
 
 ```bash
-npx skills add rockcookies/skills --skill='vue-best-practices' -g
+npx skills add joker-ye/skills --skill='vue-best-practices' -g
 ```
 
 在 skills 中了解更多关于 CLI 的使用方法。 [skills](https://github.com/vercel-labs/skills).
